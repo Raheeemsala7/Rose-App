@@ -1,10 +1,11 @@
 'use client';
 
+import { Suspense } from 'react';
 import { Link, usePathname } from '@/src/i18n/navigation';
 import { useLocale } from 'next-intl';
 import { useSearchParams } from 'next/navigation';
 
-export default function LangToggle() {
+function LangToggleContent() {
   const pathName = usePathname();
   const locale = useLocale();
   const searchParams = useSearchParams();
@@ -20,12 +21,20 @@ export default function LangToggle() {
         href={href}
         locale={locale === 'ar' ? 'en' : 'ar'}
         prefetch={false}
-        className={
-          locale === 'en' ? 'font-[family-name:var(--font-tajawal)] ' : ''
-        }
+        className={locale === 'en' ? 'font-[family-name:var(--font-tajawal)] ' : ''}
       >
         {language}
       </Link>
     </div>
+  );
+}
+
+export default function LangToggle() {
+  // useSearchParams() requires a Suspense boundary during static prerendering,
+  // otherwise the whole route falls back to client-side rendering.
+  return (
+    <Suspense fallback={null}>
+      <LangToggleContent />
+    </Suspense>
   );
 }

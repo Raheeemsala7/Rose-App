@@ -60,6 +60,85 @@
     "unknownError": "خطأ غير معروف",
     "somethingWentWwrong": "حدث خطأ ما"
   },
+  "auth": {
+    "register": {
+      "title": "إنشاء حساب",
+      "subtitle": "انضم إلى عائلتنا!",
+      "header": {
+        "title": "إنشاء حساب",
+        "title-description-step-2": "أدخل رمز التحقق",
+        "title-description-step-3": "أخبرنا المزيد عنك",
+        "title-description-step-4": "أنشئ كلمة مرور قوية",
+        "description-step-2": "لقد أرسلنا رمزًا مكونًا من 6 أرقام إلى {email} <button> تعديل </button>",
+        "description-step-3": "بعض التفاصيل للبدء",
+        "description-step-4": "اختر كلمة مرور آمنة لحماية حسابك"
+      },
+      "fields": {
+        "email": "البريد الإلكتروني",
+        "emailPlaceholder": "you@example.com",
+        "otp": "رمز التحقق",
+        "otpPlaceholder": "رمز من 6 أرقام",
+        "firstName": "الاسم الأول",
+        "firstNamePlaceholder": "زوي",
+        "lastName": "اسم العائلة",
+        "lastNamePlaceholder": "جوناثان",
+        "username": "اسم المستخدم",
+        "usernamePlaceholder": "zoe123",
+        "phone": "رقم الهاتف",
+        "phonePlaceholder": "+20 101 234 5678",
+        "gender": "الجنس",
+        "genderPlaceholder": "اختر الجنس",
+        "password": "كلمة المرور",
+        "passwordPlaceholder": "أدخل كلمة مرور قوية",
+        "confirmPassword": "تأكيد كلمة المرور",
+        "confirmPasswordPlaceholder": "أعد إدخال كلمة المرور"
+      },
+      "gender": {
+        "male": "ذكر",
+        "female": "أنثى"
+      },
+      "validation": {
+        "firstName-required": "الاسم الأول مطلوب",
+        "firstName-min": "يجب ألا يقل الاسم الأول عن حرفين",
+        "lastName-required": "اسم العائلة مطلوب",
+        "lastName-min": "يجب ألا يقل اسم العائلة عن حرفين",
+        "username-required": "اسم المستخدم مطلوب",
+        "username-min": "يجب ألا يقل اسم المستخدم عن حرفين",
+        "email-required": "البريد الإلكتروني مطلوب",
+        "email-invalid": "أدخل بريدًا إلكترونيًا صحيحًا",
+        "phone-required": "رقم الهاتف مطلوب",
+        "phone-invalid": "أدخل رقم هاتف صحيحًا",
+        "otp-required": "أدخل رمز التحقق",
+        "otp-invalid": "يجب أن يتكون الرمز من 6 أرقام",
+        "gender-required": "اختر الجنس",
+        "password-required": "كلمة المرور مطلوبة",
+        "password-minLength": "يجب أن تكون كلمة المرور 8 أحرف على الأقل",
+        "password-uppercase": "يجب أن تحتوي على حرف كبير",
+        "password-lowercase": "يجب أن تحتوي على حرف صغير",
+        "password-digit": "يجب أن تحتوي على رقم",
+        "password-special": "يجب أن تحتوي على رمز خاص",
+        "confirmPassword-required": "تأكيد كلمة المرور مطلوب",
+        "confirmPassword-mismatch": "كلمتا المرور غير متطابقتين"
+      },
+      "button": {
+        "back": "رجوع",
+        "next": "التالي",
+        "verify": "تحقق من الرمز",
+        "create-account": "إنشاء الحساب"
+      },
+      "success": "تم إنشاء الحساب بنجاح",
+      "verification-email-sent": "تم إرسال رمز التحقق إلى {email}",
+      "resend-success": "تم إرسال الرمز بنجاح",
+      "email-in-use": "البريد الإلكتروني مستخدم بالفعل",
+      "verification-failed": "فشل التحقق. حاول مرة أخرى.",
+      "register-support": {
+        "step-1": "هل لديك حساب بالفعل؟ <a> تسجيل الدخول </a>",
+        "step-2": "هل تحتاج إلى مساعدة؟ <a> تواصل معنا </a>"
+      },
+      "send-new-code": "إرسال رمز جديد",
+      "resend-code-countdown": "إعادة إرسال الرمز خلال {countdown} ثانية"
+    }
+  },
   "home-page": {
     "hero-section": {
       "banner": {
@@ -304,5 +383,70 @@
     "checkout-button": "إتمام الطلب",
     "discount": "خصم",
     "coupon-min-purchase": "الحد الأدنى للشراء غير مكتمل"
+  },
+  "accountSettings": {
+    "title": "إعدادات الحساب",
+    "sidebar": {
+      "profile": "الملف الشخصي",
+      "changePassword": "تغيير كلمة المرور",
+      "logout": "تسجيل الخروج"
+    },
+    "profile": {
+      "upload-photo-title": "رفع صورة",
+      "upload-photo-description": "يمكنك رفع صورة بصيغة .jpg أو .png أو .gif بحجم أقصى 5 ميجابايت.",
+      "upload-failed": "فشل رفع الصورة، حاول مرة أخرى.",
+      "file-too-large": "الصورة كبيرة، الحجم الأقصى 5 ميجا",
+      "invalid-file-type": "امتداد الملف غير مدعوم",
+      "confirm-word": "حذف",
+      "confirm-word-label": "اكتب {word} للتأكيد",
+      "firstName": "الاسم الأول",
+      "lastName": "الاسم الأخير",
+      "email": "البريد الإلكتروني",
+      "phone": "رقم الهاتف",
+      "gender": "النوع",
+      "submit-changes": "حفظ التعديلات",
+      "delete-account": "حذف الحساب",
+      "saving": "جارٍ الحفظ...",
+      "update-success": "تم تحديث ملفك الشخصي بنجاح.",
+      "update-failed": "فشل تحديث الملف الشخصي. حاول مرة أخرى.",
+      "validation": {
+        "firstName-required": "الاسم الأول مطلوب",
+        "lastName-required": "الاسم الأخير مطلوب",
+        "phone-required": "رقم الهاتف مطلوب",
+        "phone-invalid": "رقم الهاتف غير صحيح",
+        "photo-required": "يرجى اختيار صورة للرفع",
+        "photo-too-large": "الصورة كبيرة، الحجم الأقصى 5 ميجا",
+        "photo-invalid-type": "امتداد الملف غير مدعوم"
+      },
+      "delete": {
+        "title": "حذف حسابك؟",
+        "description": "هذا الإجراء نهائي ولا يمكن التراجع عنه.",
+        "cancel": "إلغاء",
+        "confirm": "نعم، احذف",
+        "deleting": "جارٍ الحذف...",
+        "success": "تم حذف حسابك بنجاح.",
+        "failed": "فشل حذف الحساب. حاول مرة أخرى."
+      }
+    },
+    "updatePassword": {
+      "title": "تغيير كلمة المرور",
+      "oldPassword": "كلمة المرور الحالية",
+      "newPassword": "كلمة المرور الجديدة",
+      "confirmPassword": "تأكيد كلمة المرور الجديدة",
+      "placeholder": "********",
+      "submit": "تغيير كلمة المرور",
+      "success": "تم تحديث كلمة المرور الخاصة بك. يرجى تسجيل الدخول مرة أخرى.",
+      "validation": {
+        "currentPasswordRequired": "كلمة المرور الحالية مطلوبة",
+        "newPasswordRequired": "كلمة المرور الجديدة مطلوبة",
+        "confirmPasswordRequired": "تأكيد كلمة المرور مطلوب",
+        "minLength": "يجب أن تكون كلمة المرور 8 أحرف على الأقل",
+        "uppercase": "يجب أن تحتوي كلمة المرور على حرف كبير",
+        "lowercase": "يجب أن تحتوي كلمة المرور على حرف صغير",
+        "digit": "يجب أن تحتوي كلمة المرور على رقم",
+        "special": "يجب أن تحتوي كلمة المرور على رمز خاص",
+        "mismatch": "كلمة المرور الجديدة وتأكيد كلمة المرور غير متطابقتين"
+      }
+    }
   }
 }

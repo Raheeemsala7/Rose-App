@@ -60,6 +60,85 @@
     "unknownError": "Unknown error",
     "somethingWentWwrong": "Something went wrong"
   },
+  "auth": {
+    "register": {
+      "title": "Create Account",
+      "subtitle": "Become part of our family!",
+      "header": {
+        "title": "Create Account",
+        "title-description-step-2": "Enter the OTP Code",
+        "title-description-step-3": "Tell us more about you",
+        "title-description-step-4": "Create a strong password",
+        "description-step-2": "We have sent a 6-digit code to {email} <button> Edit </button>",
+        "description-step-3": "A few details to get started",
+        "description-step-4": "Choose a secure password to protect your account"
+      },
+      "fields": {
+        "email": "Email",
+        "emailPlaceholder": "you@example.com",
+        "otp": "Verification code",
+        "otpPlaceholder": "6-digit code",
+        "firstName": "First name",
+        "firstNamePlaceholder": "Zoe",
+        "lastName": "Last name",
+        "lastNamePlaceholder": "Jonathan",
+        "username": "Username",
+        "usernamePlaceholder": "zoe123",
+        "phone": "Phone",
+        "phonePlaceholder": "+20 101 234 5678",
+        "gender": "Gender",
+        "genderPlaceholder": "Select gender",
+        "password": "Password",
+        "passwordPlaceholder": "Enter a strong password",
+        "confirmPassword": "Confirm password",
+        "confirmPasswordPlaceholder": "Re-enter your password"
+      },
+      "gender": {
+        "male": "Male",
+        "female": "Female"
+      },
+      "validation": {
+        "firstName-required": "First name is required",
+        "firstName-min": "First name must be at least 2 characters",
+        "lastName-required": "Last name is required",
+        "lastName-min": "Last name must be at least 2 characters",
+        "username-required": "Username is required",
+        "username-min": "Username must be at least 2 characters",
+        "email-required": "Email is required",
+        "email-invalid": "Enter a valid email address",
+        "phone-required": "Phone number is required",
+        "phone-invalid": "Enter a valid phone number",
+        "otp-required": "Enter the verification code",
+        "otp-invalid": "The code must be 6 digits",
+        "gender-required": "Select a gender",
+        "password-required": "Password is required",
+        "password-minLength": "Password must be at least 8 characters",
+        "password-uppercase": "Must include an uppercase letter",
+        "password-lowercase": "Must include a lowercase letter",
+        "password-digit": "Must include a number",
+        "password-special": "Must include a special character",
+        "confirmPassword-required": "Confirm password is required",
+        "confirmPassword-mismatch": "Passwords do not match"
+      },
+      "button": {
+        "back": "Back",
+        "next": "Next",
+        "verify": "Verify Code",
+        "create-account": "Create Account"
+      },
+      "success": "Account created successfully",
+      "verification-email-sent": "Verification code sent to {email}",
+      "resend-success": "Code sent successfully",
+      "email-in-use": "Email is already in use",
+      "verification-failed": "Verification failed. Please try again.",
+      "register-support": {
+        "step-1": "Already have an account? <a> Login </a>",
+        "step-2": "Need help? <a> Contact us </a>"
+      },
+      "send-new-code": "Send a new code",
+      "resend-code-countdown": "Resend code in {countdown}s"
+    }
+  },
   "home-page": {
     "hero-section": {
       "banner": {
@@ -304,5 +383,70 @@
     "checkout-button": "Proceed to Checkout",
     "discount": "Discount",
     "coupon-min-purchase": "Minimum purchase not met"
+  },
+  "accountSettings": {
+    "title": "Account Settings",
+    "sidebar": {
+      "profile": "Profile",
+      "changePassword": "Change Password",
+      "logout": "Logout"
+    },
+    "profile": {
+      "upload-photo-title": "Upload Photo",
+      "upload-photo-description": "You can upload a .jpg, .png, or .gif photo with max size of 5MB.",
+      "upload-failed": "Failed to upload photo, please try again.",
+      "file-too-large": "Image is too large, max size is 5MB",
+      "invalid-file-type": "Unsupported file type",
+      "confirm-word": "DELETE",
+      "confirm-word-label": "Type {word} to confirm",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email",
+      "phone": "Phone",
+      "gender": "Gender",
+      "submit-changes": "Save Changes",
+      "delete-account": "Delete account",
+      "saving": "Saving...",
+      "update-success": "Your profile has been updated successfully.",
+      "update-failed": "Failed to update your profile. Please try again.",
+      "validation": {
+        "firstName-required": "First name is required",
+        "lastName-required": "Last name is required",
+        "phone-required": "Phone number is required",
+        "phone-invalid": "Phone number is invalid",
+        "photo-required": "Please choose a photo to upload",
+        "photo-too-large": "Image is too large, max size is 5MB",
+        "photo-invalid-type": "Unsupported file type"
+      },
+      "delete": {
+        "title": "Delete your account?",
+        "description": "This action is permanent and cannot be undone.",
+        "cancel": "Cancel",
+        "confirm": "Yes, delete",
+        "deleting": "Deleting...",
+        "success": "Your account has been deleted successfully.",
+        "failed": "Failed to delete your account. Please try again."
+      }
+    },
+    "updatePassword": {
+      "title": "Change Password",
+      "oldPassword": "Current Password",
+      "newPassword": "New Password",
+      "confirmPassword": "Confirm New Password",
+      "placeholder": "********",
+      "submit": "Change Password",
+      "success": "Your password has been updated. Please login again.",
+      "validation": {
+        "currentPasswordRequired": "Current password is required",
+        "newPasswordRequired": "New password is required",
+        "confirmPasswordRequired": "Confirm password is required",
+        "minLength": "Password must be at least 8 characters",
+        "uppercase": "Password must include an uppercase letter",
+        "lowercase": "Password must include a lowercase letter",
+        "digit": "Password must include a number",
+        "special": "Password must include a special character",
+        "mismatch": "New password and confirm password do not match"
+      }
+    }
   }
 }

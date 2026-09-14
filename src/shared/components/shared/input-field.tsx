@@ -26,7 +26,6 @@ export default function InputField({
   isError = false,
   type = 'text',
   hasSearch = false,
-  required = true,
   ...props
 }: InputFieldProps) {
   const generatedId = useId();
@@ -39,8 +38,6 @@ export default function InputField({
   const passwordToggleLabel = isPasswordVisible
     ? 'Hide password'
     : 'Show password';
-
-    console.log(type , isError)
 
   return (
     <div className="flex flex-col justify-start gap-y-1.5">
@@ -60,7 +57,6 @@ export default function InputField({
           className={cn(hasSearch && 'pl-8', isPassword && 'ltr:pr-10 rtl:pl-10', className)}
           id={inputId}
           placeholder={placeholder}
-          // required={required}
           disabled={disabled}
           aria-invalid={isError}
           type={inputType}
