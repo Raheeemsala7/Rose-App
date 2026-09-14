@@ -47,7 +47,7 @@ const UserDropMenu = ({ name, firstName }: { name: string; firstName: string }) 
                     {[
                         { href: "/profile", icon: User, label: "Profile" },
                         { href: "/orders", icon: ScrollText, label: "Orders" },
-                        { href: "/dashboard", icon: Settings, label: "Dashboard" },
+                        { href: "/admin", icon: Settings, label: "Dashboard" },
                     ].map(({ href, icon: Icon, label }) => (
                         <DropdownMenuItem
                             key={href}
