@@ -11,6 +11,10 @@ export function useIsMobile() {
       setIsMobile(window.innerWidth < MOBILE_BREAKPOINT)
     }
     mql.addEventListener("change", onChange)
+    // Seed the initial value on mount. This intentionally synchronizes the
+    // hook state with the browser viewport once, avoiding a hydration
+    // mismatch with the server-rendered (desktop) tree.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setIsMobile(window.innerWidth < MOBILE_BREAKPOINT)
     return () => mql.removeEventListener("change", onChange)
   }, [])

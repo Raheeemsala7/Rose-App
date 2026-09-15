@@ -448,5 +448,67 @@
         "mismatch": "New password and confirm password do not match"
       }
     }
+  },
+  "dashboard": {
+    "navMain": {
+      "overview": "Dashboard",
+      "categories": "Categories",
+      "occasions": "Occasions",
+      "products": "Products"
+    },
+    "title": "Dashboard",
+    "subtitle": "Overview of your store's performance",
+    "summarySection": "Summary",
+    "summary": {
+      "totalProducts": "Total Products",
+      "totalOrders": "Total Orders",
+      "totalCategories": "Categories",
+      "totalRevenue": "Total Revenue"
+    },
+    "revenue": {
+      "title": "Revenue",
+      "subtitle": "Revenue trend over the last {period}",
+      "period": "Period",
+      "revenue": "Revenue",
+      "periodMonthly": "Monthly",
+      "periodLastWeek": "Last Week"
+    },
+    "orderStatus": {
+      "title": "Order Status",
+      "subtitle": "Current order distribution",
+      "completed": "Completed",
+      "inProgress": "In Progress",
+      "canceled": "Cancelled",
+      "total": "Total",
+      "totalOrders": "{count} orders total"
+    },
+    "categories": {
+      "title": "Products per Category",
+      "subtitle": "Distribution of products by category",
+      "products": "Products"
+    },
+    "topSelling": {
+      "title": "Top Selling Products",
+      "subtitle": "Best performers by units sold",
+      "rank": "#",
+      "product": "Product",
+      "price": "Unit Price",
+      "sales": "Units Sold"
+    },
+    "lowStock": {
+      "title": "Low Stock Products",
+      "subtitle": "Products that are running low on inventory",
+      "stock": "in stock",
+      "critical": "Critical",
+      "units": "Products"
+    },
+    "state": {
+      "loading": "Loading dashboard...",
+      "errorTitle": "Something went wrong",
+      "errorMessage": "We couldn't load your dashboard data. Please try again.",
+      "retry": "Try Again",
+      "emptyTitle": "No data yet",
+      "emptyMessage": "Dashboard statistics will appear here once there is activity on your store."
+    }
   }
 }

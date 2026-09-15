@@ -448,5 +448,67 @@
         "mismatch": "كلمة المرور الجديدة وتأكيد كلمة المرور غير متطابقتين"
       }
     }
+  },
+  "dashboard": {
+    "navMain": {
+      "overview": "لوحة التحكم",
+      "categories": "الفئات",
+      "occasions": "المناسبات",
+      "products": "المنتجات"
+    },
+    "title": "لوحة التحكم",
+    "subtitle": "نظرة عامة على أداء متجرك",
+    "summarySection": "الملخص",
+    "summary": {
+      "totalProducts": "إجمالي المنتجات",
+      "totalOrders": "إجمالي الطلبات",
+      "totalCategories": "الفئات",
+      "totalRevenue": "إجمالي الإيرادات"
+    },
+    "revenue": {
+      "title": "الإيرادات",
+      "subtitle": "اتجاه الإيرادات خلال آخر {period}",
+      "period": "الفترة",
+      "revenue": "الإيرادات",
+      "periodMonthly": "شهرياً",
+      "periodLastWeek": "الأسبوع الماضي"
+    },
+    "orderStatus": {
+      "title": "حالة الطلبات",
+      "subtitle": "توزيع الطلبات الحالية",
+      "completed": "مكتملة",
+      "inProgress": "قيد التنفيذ",
+      "canceled": "ملغية",
+      "total": "الإجمالي",
+      "totalOrders": "{count} طلبات إجمالاً"
+    },
+    "categories": {
+      "title": "المنتجات حسب الفئة",
+      "subtitle": "توزيع المنتجات حسب الفئة",
+      "products": "المنتجات"
+    },
+    "topSelling": {
+      "title": "أفضل المنتجات مبيعًا",
+      "subtitle": "الأفضل أداءً حسب الوحدات المباعة",
+      "rank": "#",
+      "product": "المنتج",
+      "price": "سعر الوحدة",
+      "sales": "الوحدات المباعة"
+    },
+    "lowStock": {
+      "title": "المخزون المنخفض",
+      "subtitle": "المنتجات التي أوشك مخزونها على النفاد",
+      "stock": "في المخزون",
+      "critical": "حرج",
+      "units": "منتج"
+    },
+    "state": {
+      "loading": "جارٍ تحميل لوحة التحكم...",
+      "errorTitle": "حدث خطأ ما",
+      "errorMessage": "تعذر تحميل بيانات لوحة التحكم. يرجى المحاولة مرة أخرى.",
+      "retry": "إعادة المحاولة",
+      "emptyTitle": "لا توجد بيانات بعد",
+      "emptyMessage": "ستظهر إحصائيات لوحة التحكم هنا بمجرد وجود نشاط على متجرك."
+    }
   }
 }

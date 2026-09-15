@@ -35,6 +35,8 @@ const buttonVariants = cva(
         lg: 'h-11 px-6 gap-2',
 
         icon: 'size-10',
+
+        'icon-sm': 'size-7',
       },
     },
 

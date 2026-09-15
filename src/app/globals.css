@@ -6,6 +6,21 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
 
+  /* Shadcn-compatible semantic colors mapped to the Rose App design tokens.
+     These backport shadcn/ui primitives (Card, Skeleton, Tooltip, Sidebar) that
+     reference card/muted colors so they resolve through the ds-* system. */
+  --color-card: var(--bg-elevated);
+  --color-card-foreground: var(--text-default);
+  --color-muted: var(--bg-muted);
+  --color-muted-foreground: var(--text-muted);
+
+  /* Recharts chart palette — adapts to light/dark via --chart-N beneath. */
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
   /* ─── Burgundy (deep wine-purple primary — from the navbar/header in design) ─── */
   --color-burgundy-50:  #f5f0f5;
   --color-burgundy-100: #e8d9ea;
@@ -218,6 +233,13 @@
   --radius-xl:  8px;
   --radius-2xl: 12px;
   --radius-3xl: 20px;
+
+  /* ── Charts (burgundy/blush/gold — brand palette) ── */
+  --chart-1: #6b3373;
+  --chart-2: #d95c7a;
+  --chart-3: #d97706;
+  --chart-4: #a08ca3;
+  --chart-5: #4f2656;
 }
 
 
@@ -337,6 +359,13 @@
   /* ── Rings ── */
   --ring-default: 0 0 0 3px rgb(107 51 115 / 30%);
   --ring-danger:  0 0 0 3px #3a1b3f;
+
+  /* ── Charts ── */
+  --chart-1: #b88dbe;
+  --chart-2: #ffb8c8;
+  --chart-3: #fcd34d;
+  --chart-4: #a08ca3;
+  --chart-5: #d0b3d4;
 }
 
 /* ─── RTL font switch ─── */
