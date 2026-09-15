@@ -482,7 +482,7 @@
       "total": "Total",
       "totalOrders": "{count} orders total"
     },
-    "categories": {
+    "categoriesChart": {
       "title": "Products per Category",
       "subtitle": "Distribution of products by category",
       "products": "Products"
@@ -509,6 +509,91 @@
       "retry": "Try Again",
       "emptyTitle": "No data yet",
       "emptyMessage": "Dashboard statistics will appear here once there is activity on your store."
+    },
+    "breadcrumb": {
+      "overview": "Dashboard",
+      "categories": "Categories",
+      "occasions": "Occasions",
+      "addNew": "Add New",
+      "update": "Update"
+    },
+    "common": {
+      "search": "Search...",
+      "add": "Add",
+      "edit": "Edit",
+      "delete": "Delete",
+      "submit": "Save",
+      "cancel": "Cancel",
+      "loading": "Loading...",
+      "saving": "Saving...",
+      "deleting": "Deleting...",
+      "name": "Name",
+      "image": "Image",
+      "uploadImage": "Upload file",
+      "viewImage": "View current image",
+      "uploading": "Uploading...",
+      "actions": "Actions",
+      "products": "Products",
+      "firstAction": "Add your first item now",
+      "backToList": "Back to list",
+      "prev": "Previous",
+      "next": "Next",
+      "pageInfo": "Page {current} of {total}",
+      "immutable": "System",
+      "loadError": "We couldn't load the items. Please try again.",
+      "retry": "Try Again"
+    },
+    "categories": {
+      "title": "All Categories",
+      "addNew": "+ Add a new category",
+      "addNewTitle": "Add a New Category",
+      "editTitle": "Update Category: {title}",
+      "namePlaceholder": "Enter category name",
+      "imageRequired": "Category image is required",
+      "titleRequired": "Category name is required",
+      "titleTooShort": "Category name must be at least 2 characters",
+      "imageTooLarge": "Image must be smaller than 5MB",
+      "imageInvalidType": "Image must be a JPEG, PNG, GIF, or WebP file",
+      "emptyTitle": "No categories yet",
+      "emptyMessage": "Start by adding your first category to organize your products.",
+      "addFirst": "Add first category",
+      "created": "Category created successfully",
+      "updated": "Category updated successfully",
+      "deleted": "Category deleted successfully",
+      "createFailed": "Failed to create category",
+      "updateFailed": "Failed to update category",
+      "deleteFailed": "Failed to delete category",
+      "notFound": "Category not found",
+      "deleteConfirm": {
+        "title": "Delete Category",
+        "message": "Are you sure you want to delete \"{title}\"? This action cannot be undone."
+      }
+    },
+    "occasions": {
+      "title": "All Occasions",
+      "addNew": "+ Add a new occasion",
+      "addNewTitle": "Add a New Occasion",
+      "editTitle": "Update Occasion: {title}",
+      "namePlaceholder": "Enter occasion name",
+      "imageRequired": "Occasion image is required",
+      "titleRequired": "Occasion name is required",
+      "titleTooShort": "Occasion name must be at least 2 characters",
+      "imageTooLarge": "Image must be smaller than 5MB",
+      "imageInvalidType": "Image must be a JPEG, PNG, GIF, or WebP file",
+      "emptyTitle": "No occasions yet",
+      "emptyMessage": "Start by adding your first occasion to organize products by occasion.",
+      "addFirst": "Add first occasion",
+      "created": "Occasion created successfully",
+      "updated": "Occasion updated successfully",
+      "deleted": "Occasion deleted successfully",
+      "createFailed": "Failed to create occasion",
+      "updateFailed": "Failed to update occasion",
+      "deleteFailed": "Failed to delete occasion",
+      "notFound": "Occasion not found",
+      "deleteConfirm": {
+        "title": "Delete Occasion",
+        "message": "Are you sure you want to delete \"{title}\"? This action cannot be undone."
+      }
     }
   }
 }

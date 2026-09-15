@@ -40,9 +40,6 @@ export async function StatisticsDashboard({
     throw new Error(api.message || "Failed to load admin statistics")
   }
 
-  console.log(api);
-  
-  
   const {
     summary,
     categories,
@@ -51,7 +48,6 @@ export async function StatisticsDashboard({
     topSellingProducts,
     lowStockProducts,
   } = api.payload
-  console.log(revenue);
 
   const hasData =
     summary.totalOrders > 0 ||
@@ -106,7 +102,7 @@ export async function StatisticsDashboard({
 
         <Card>
           <CardHeader>
-            <CardTitle>{t("categories.title")}</CardTitle>
+            <CardTitle>{t("categoriesChart.title")}</CardTitle>
           </CardHeader>
           <CardContent>
             <CategoriesChart categories={categories} locale={locale} />

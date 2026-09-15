@@ -14,7 +14,7 @@ export function CategoriesChart({
   categories,
   locale,
 }: CategoriesChartProps) {
-  const t = useTranslations("dashboard.categories")
+  const t = useTranslations("dashboard.categoriesChart")
   const td = useTranslations("dashboard")
 
   if (categories.length === 0) {

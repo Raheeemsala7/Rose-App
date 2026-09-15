@@ -482,7 +482,7 @@
       "total": "الإجمالي",
       "totalOrders": "{count} طلبات إجمالاً"
     },
-    "categories": {
+    "categoriesChart": {
       "title": "المنتجات حسب الفئة",
       "subtitle": "توزيع المنتجات حسب الفئة",
       "products": "المنتجات"
@@ -509,6 +509,91 @@
       "retry": "إعادة المحاولة",
       "emptyTitle": "لا توجد بيانات بعد",
       "emptyMessage": "ستظهر إحصائيات لوحة التحكم هنا بمجرد وجود نشاط على متجرك."
+    },
+    "breadcrumb": {
+      "overview": "لوحة التحكم",
+      "categories": "الفئات",
+      "occasions": "المناسبات",
+      "addNew": "إضافة جديد",
+      "update": "تعديل"
+    },
+    "common": {
+      "search": "بحث...",
+      "add": "إضافة",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "submit": "حفظ",
+      "cancel": "إلغاء",
+      "loading": "جارٍ التحميل...",
+      "saving": "جارٍ الحفظ...",
+      "deleting": "جارٍ الحذف...",
+      "name": "الاسم",
+      "image": "الصورة",
+      "uploadImage": "رفع صورة",
+      "viewImage": "عرض الصورة الحالية",
+      "uploading": "جارٍ الرفع...",
+      "actions": "الإجراءات",
+      "products": "المنتجات",
+      "firstAction": "أضف أول عنصر الآن",
+      "backToList": "العودة إلى القائمة",
+      "prev": "السابق",
+      "next": "التالي",
+      "pageInfo": "الصفحة {current} من {total}",
+      "immutable": "النظام",
+      "loadError": "تعذر تحميل العناصر. يرجى المحاولة مرة أخرى.",
+      "retry": "إعادة المحاولة"
+    },
+    "categories": {
+      "title": "جميع الفئات",
+      "addNew": "+ إضافة فئة جديدة",
+      "addNewTitle": "إضافة فئة جديدة",
+      "editTitle": "تعديل الفئة: {title}",
+      "namePlaceholder": "أدخل اسم الفئة",
+      "imageRequired": "صورة الفئة مطلوبة",
+      "titleRequired": "اسم الفئة مطلوب",
+      "titleTooShort": "يجب أن يتكون اسم الفئة من حرفين على الأقل",
+      "imageTooLarge": "يجب أن تكون الصورة أقل من 5 ميجابايت",
+      "imageInvalidType": "يجب أن تكون الصورة بصيغة JPEG أو PNG أو GIF أو WebP",
+      "emptyTitle": "لا توجد فئات بعد",
+      "emptyMessage": "ابدأ بإضافة أول فئة لتنظيم منتجاتك.",
+      "addFirst": "أضف أول فئة",
+      "created": "تم إنشاء الفئة بنجاح",
+      "updated": "تم تحديث الفئة بنجاح",
+      "deleted": "تم حذف الفئة بنجاح",
+      "createFailed": "فشل إنشاء الفئة",
+      "updateFailed": "فشل تحديث الفئة",
+      "deleteFailed": "فشل حذف الفئة",
+      "notFound": "الفئة غير موجودة",
+      "deleteConfirm": {
+        "title": "تأكيد حذف الفئة",
+        "message": "هل أنت متأكد من حذف الفئة \"{title}\"؟ لا يمكن التراجع عن هذا الإجراء."
+      }
+    },
+    "occasions": {
+      "title": "جميع المناسبات",
+      "addNew": "+ إضافة مناسبة جديدة",
+      "addNewTitle": "إضافة مناسبة جديدة",
+      "editTitle": "تعديل المناسبة: {title}",
+      "namePlaceholder": "أدخل اسم المناسبة",
+      "imageRequired": "صورة المناسبة مطلوبة",
+      "titleRequired": "اسم المناسبة مطلوب",
+      "titleTooShort": "يجب أن يتكون اسم المناسبة من حرفين على الأقل",
+      "imageTooLarge": "يجب أن تكون الصورة أقل من 5 ميجابايت",
+      "imageInvalidType": "يجب أن تكون الصورة بصيغة JPEG أو PNG أو GIF أو WebP",
+      "emptyTitle": "لا توجد مناسبات بعد",
+      "emptyMessage": "ابدأ بإضافة أول مناسبة لتنظيم منتجاتك حسب المناسبات.",
+      "addFirst": "أضف أول مناسبة",
+      "created": "تم إنشاء المناسبة بنجاح",
+      "updated": "تم تحديث المناسبة بنجاح",
+      "deleted": "تم حذف المناسبة بنجاح",
+      "createFailed": "فشل إنشاء المناسبة",
+      "updateFailed": "فشل تحديث المناسبة",
+      "deleteFailed": "فشل حذف المناسبة",
+      "notFound": "المناسبة غير موجودة",
+      "deleteConfirm": {
+        "title": "تأكيد حذف المناسبة",
+        "message": "هل أنت متأكد من حذف المناسبة \"{title}\"؟ لا يمكن التراجع عن هذا الإجراء."
+      }
     }
   }
 }

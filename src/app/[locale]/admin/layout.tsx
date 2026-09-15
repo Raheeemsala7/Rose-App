@@ -17,8 +17,7 @@ export default async function layout({ children }: { children: React.ReactNode }
         <SidebarProvider>
             <AdminAppSidebar user={session.user} />
             <main className='size-full flex flex-col flex-1 min-h-screen'>
-                <SiteHeader user={session.user} />
-                {children}
+=                {children}
             </main>
         </SidebarProvider>
     )
